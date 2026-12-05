@@ -34,7 +34,7 @@
 
   function mountDiagram(block, text, index) {
     const host = document.createElement('div')
-    host.className = 'mermaid adt-mermaid'
+    host.className = 'mermaid valentus-mermaid'
     host.setAttribute('data-mermaid-index', String(index))
     host.textContent = text.trim()
     block.replaceWith(host)
@@ -47,7 +47,7 @@
         resolve(window.mermaid)
         return
       }
-      const existing = document.querySelector('script[data-adt-mermaid]')
+      const existing = document.querySelector('script[data-valentus-mermaid]')
       if (existing) {
         existing.addEventListener('load', () => resolve(window.mermaid))
         existing.addEventListener('error', reject)
@@ -80,7 +80,7 @@
   }
 
   function boot() {
-    renderAll().catch((err) => console.warn('[adt-mermaid]', err))
+    renderAll().catch((err) => console.warn('[valentus-mermaid]', err))
   }
 
   if (document.readyState === 'loading') {
