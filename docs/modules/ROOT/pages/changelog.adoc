@@ -1,92 +1,14 @@
-= Changelog
-:description: Timeline of functional changes to the connectome-fs docs hub.
-:page-audience: Visitors and maintainers tracking hub changes
-:page-usage-context: Public changelog index
-:page-orig-author: Ryan Johnson
-:page-last-author: Cursor agent on behalf of Ryan Johnson
-:page-last-edited: 2026-09-10
+= Combined Changelog
+:navtitle: Changelog
+:changelog-scope: hub
+:description: Auto-aggregated changelog hub across connectome-fs Org-wide updates, Docs Site infrastructure, Project Components, and Satellite Repositories.
+:keywords: changelog, combined changelog, org-wide changelog, docs site changelog, connectome-fs
 
-ifndef::page-context-active[]
-Audience:: {page-audience}
-Usage context:: {page-usage-context}
-Original author:: {page-orig-author}
-Last author:: {page-last-author}
-Last updated:: {page-last-edited}
-endif::[]
+connectome-fs separates changes into four clear scopes and combines them below at build time (also emitted as `/changelog-feed.json`):
 
-== 2026-12-12
+* **xref:changelog/org.adoc[Org-wide Changelog]** — organization-wide updates, repository topology, and cross-project milestones.
+* **xref:changelog/site.adoc[Docs Site Changelog]** — changes to `connectome-fs.github.io/docs`, Facto stack extensions, and Valentus UI bundle.
+* **Project Components** — per-project `changelog.adoc` pages authored inside each Antora-wired repository (including `connectome-fs`).
+* **Satellite Repositories** — standalone repositories without their own Antora component, cross-linked in `docs/satellites.yml`.
 
-=== Facto v0.5 and Valentus 4
-
-* Moved the hub from the rolling Facto `v0.2` line and the Valentus `v2` bundle to the rolling Facto `v0.5` line (currently 0.5.14) and the rolling Valentus `v4` bundle (currently 4.3.10), and refreshed the lockfile. The hub's footer override now includes the Valentus 4 light/dark toggle slot.
-
-== 2026-09-10 — page-context 0.6.6 author spacing
-
-xref:changelog-details/2026-09-10 - page-context author spacing.adoc[Details]
-
-* Lockfile picks up `@antora-supplemental/page-context` **0.6.6** (flex gap between name, avatar, and `via \{product}` in the byline and footer)
-
-== 2026-09-10 — page-context 0.6.3 author chrome
-
-xref:changelog-details/2026-09-10 - page-context author via chrome.adoc[Details]
-
-* Lockfile picks up `@antora-supplemental/page-context` **0.6.3** (name → circular avatar → `via {product}`; meta stays plain human)
-
-== 2026-09-10 — Valentus 2.0.30 top-level nav-list inset
-
-xref:changelog-details/2026-09-10 - valentus top-level nav-list margin.adoc[Details]
-
-* Rebuild against Valentus rolling `v2` after **2.0.30**: drop redundant left margin on the root tree list (rail padding already insets)
-
-== 2026-09-10 — Copyable breadcrumb path (Valentus 2.0.28)
-
-xref:changelog-details/2026-09-10 - copyable breadcrumb path.adoc[Details]
-
-* Rebuild against Valentus rolling `v2` after **2.0.28**: site home and separators are real `/` characters (copyable path); home mark no longer uses chip chrome
-
-== 2026-09-10 — Breadcrumb component + tilde version (Valentus 2.0.27)
-
-xref:changelog-details/2026-09-10 - breadcrumb component and tilde version.adoc[Details]
-
-* Rebuild against Valentus rolling `v2` after **2.0.27**: component kicker stays; literal `~` version sits to its right; trail no longer doubles the component root under site-nav-tree
-
-== 2026-09-10 — Valentus 2.0.26 flat dark rail + hidden nav scrollbars
-
-xref:changelog-details/2026-09-10 - valentus flat rail scrollbars.adoc[Details]
-
-* Rebuild against Valentus rolling `v2` after **2.0.25** / **2.0.26**: dark side-rail wash off by default (opt in with `valentus-side-panels`); tree-nav scrollbars hidden while edge fades remain
-
-== 2026-09-10 — Nav panel width + Valentus 2.0.24
-
-xref:changelog-details/2026-09-10 - nav panel width containment.adoc[Details]
-
-* Stop painting a second full-height wash on `.nav-container` / `.nav` (Valentus owns the elevated `nav.nav-menu` panel)
-* Rebuild against Valentus rolling `v2` after **2.0.24** (tree panel stays inside `--valentus-nav-width` so h-scroll + edge fades work)
-
-== 2026-09-10 — Hub home metadata chrome
-
-xref:changelog-details/2026-09-10 - hub home metadata chrome.adoc[Details]
-
-* Hub portal home no longer shows Audience / Usage context; authorship stays at the end
-* Aligns with `@antora-supplemental/page-context` 0.5 (`page-context-surface: component-home`)
-
-== 2026-09-09 — antora-search-chat 0.1.4
-
-* Pin `@antora-supplemental/antora-search-chat` to `v0.1.4` (hierarchical scope tree without *Component* kind labels on the closed face)
-* Tag the hub with GitHub topic `antora-search-chat` for extension consumer discovery
-
-== 2026-09-09 — Nav typology icons + expand fix
-
-xref:changelog-details/2026-09-09 - nav typology and expand fix.adoc[Details]
-
-* Enabled `@antora-supplemental/nav-typology` + `nav-typology-diataxis` with companion supplemental UI
-* Fixed sidebar expand/collapse by stopping a duplicate `site.js` load in `footer-content.hbs`
-
-== 2026-09-09 — Dedicated Antora hub
-
-xref:changelog-details/2026-09-09 - dedicated antora hub.adoc[Details]
-
-* Moved the org Antora playbook and supplemental UI out of the website repo
-* Restored Valentus layered styles in supplemental head-meta (styles were missing because brand CSS alone replaced the theme partial)
-* Publishes the single public docs site at `https://connectome-fs.github.io/docs/`
-* Aggregates the product component from `connectome-fs` while keeping a `home` portal here
+// changelog-aggregator:insert

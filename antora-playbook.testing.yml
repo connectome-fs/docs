@@ -35,6 +35,7 @@ antora:
       mode: alias
     - '@antora-supplemental/build-stack'
     - '@antora-supplemental/page-edit'
+    - '@antora-supplemental/changelog-aggregator'
     - require: '@antora-supplemental/page-context/antora'
       component: home
       path: keywords

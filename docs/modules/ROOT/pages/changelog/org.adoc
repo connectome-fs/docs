@@ -1,0 +1,23 @@
+= Org-wide Changelog
+:navtitle: Org-wide Changelog
+:changelog-scope: org
+:toclevels: 3
+:description: Notable organization-wide updates across connectome-fs.
+:keywords: changelog, org-wide changelog, connectome-fs
+:page-aliases: home::changelog/org-wide.adoc
+
+This page is the org-wide changelog for connectome-fs. For Docs Site infrastructure changes see xref:changelog/site.adoc[Docs Site Changelog]; for the auto-aggregated combined view across all scopes see xref:../changelog.adoc[Combined Changelog].
+
+== 2026-12-18
+
+=== Four-scope changelog layout
+
+* Adopted `@antora-supplemental/changelog-aggregator` (`facto-stack` `v0.5.18`), consolidating the duplicate root `CHANGELOG.adoc` / `changelog-details/` into Antora (`changelog/org.adoc`, `changelog/site.adoc`, and `docs/satellites.yml`).
+
+== 2026-09-09
+
+=== Dedicated Antora hub
+
+* Moved the org Antora playbook and supplemental UI out of the website repo into `connectome-fs/docs`.
+* Publishes the single public docs site at `https://connectome-fs.github.io/docs/`, aggregating the `connectome-fs` product component alongside the `home` portal.
+* Detail: xref:changelog-details/2026-09-09 - dedicated antora hub.adoc[Dedicated Antora hub].

@@ -1,0 +1,22 @@
+satellites:
+  - repo: connectome-fs/agent-rules
+    title: connectome-fs Agent Rules
+    url: https://github.com/connectome-fs/agent-rules
+    changelogUrl: https://github.com/connectome-fs/agent-rules/blob/main/CHANGELOG.adoc
+    section: Agent Rules
+    latestDate: "2026-11-20"
+    summary: Docs template pointer.
+  - repo: connectome-fs/.github
+    title: connectome-fs Org Profile
+    url: https://github.com/connectome-fs/.github
+    changelogUrl: https://github.com/connectome-fs/.github/blob/main/CHANGELOG.adoc
+    section: Org Config
+    latestDate: "2026-11-20"
+    summary: Docs template pointer.
+  - repo: connectome-fs/connectome-fs.github.io
+    title: connectome-fs Website
+    url: https://github.com/connectome-fs/connectome-fs.github.io
+    changelogUrl: https://github.com/connectome-fs/connectome-fs.github.io/blob/main/CHANGELOG.adoc
+    section: Organization Website
+    latestDate: "2026-09-10"
+    summary: Fix host sitemap paths and point root sitemap index at /docs/sitemap.xml.

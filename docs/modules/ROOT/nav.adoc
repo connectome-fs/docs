@@ -1,2 +1,4 @@
 * xref:where-docs-live.adoc[Where docs live]
 * xref:changelog.adoc[Changelog]
+** xref:changelog/org.adoc[Org-wide Changelog]
+** xref:changelog/site.adoc[Docs Site Changelog]

@@ -45,7 +45,13 @@ The marketing website (`connectome-fs.github.io`) links here; it does not embed 
 
 == Changelog
 
-See link:CHANGELOG.adoc[CHANGELOG.adoc] and link:changelog-details/[changelog-details/].
+Canonical changelog history lives in Antora docs:
+
+* Combined Changelog (auto-aggregated): https://connectome-fs.github.io/docs/home/changelog/ (link:docs/modules/ROOT/pages/changelog.adoc[`docs/modules/ROOT/pages/changelog.adoc`])
+* Org-wide Changelog: https://connectome-fs.github.io/docs/home/changelog/org/ (link:docs/modules/ROOT/pages/changelog/org.adoc[`docs/modules/ROOT/pages/changelog/org.adoc`])
+* Docs Site Changelog: https://connectome-fs.github.io/docs/home/changelog/site/ (link:docs/modules/ROOT/pages/changelog/site.adoc[`docs/modules/ROOT/pages/changelog/site.adoc`])
+
+See link:CHANGELOG.adoc[CHANGELOG.adoc] for the root pointer.
 
 == License
 
