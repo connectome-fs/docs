@@ -80,7 +80,7 @@ jobs:
           git pull --rebase origin main && git push origin HEAD:main || echo "::warning::lockfile commit not pushed"
 
   deploy:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'repository_dispatch')
     name: Deploy to GitHub Pages
     runs-on: ubuntu-latest
     needs: build
